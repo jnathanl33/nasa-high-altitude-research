@@ -9,6 +9,8 @@ import select
 import termios
 import tty
 
+# old camera logger python script, new updated script will be posted soon!
+
 def has_enough_space(min_gb=2.0):
     usage = shutil.disk_usage(output_folder)
     free_gb = usage.free / (1024**3)
